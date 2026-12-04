@@ -868,3 +868,5 @@ footer small {
 .enlace-lab:hover {
   text-decoration: underline;
 }
+.enlace-api { margin-right: 18px; color: #f0b429; font-weight: bold; text-decoration: none; }
+.enlace-api:hover { text-decoration: underline; }
